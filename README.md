@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_regcool-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_regcool-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 RegCool 2026 is the current release of Kurt Zimmermann's freeware registry editor, version 3.005, published on 9 February 2026. The installer is a 3.29 MB setup with both 32-bit and 64-bit builds for Windows 7 through Windows 11. The window follows the familiar regedit layout: a key tree on the left, values with type and data on the right, an address bar above them and a toolbar that carries most of the daily actions.
@@ -24,7 +24,7 @@ Backup is handled from the same menu: export a key, save a full snapshot before 
 ![RegCool 2026 with the File and Tools menus open showing import, export and snapshot commands](screenshots/regcool-2026-tools-menu.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_regcool-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_regcool-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -107,7 +107,7 @@ Snapshots and exports are written to the folder you pick in the save dialog, so 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_regcool-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_regcool-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
